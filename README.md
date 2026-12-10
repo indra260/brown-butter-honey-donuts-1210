@@ -1,8 +1,8 @@
 # Brown-Butter Honey Glazed Donuts — exact amounts, 5 timed steps, 175°C fry, brown-butter glaze
 
-![Python](https://img.shields.io/badge/python-3-blue)
-![Entry](https://img.shields.io/badge/entry-1000%20chars%20max-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
+[![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/indra260/brown-butter-honey-donuts-1210/rank.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard)
+[![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/indra260/brown-butter-honey-donuts-1210/reward.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 
 A make.fun Donut Duel entry: `main.py` writes one complete donut recipe to `/output/entry.txt`.
 
