@@ -1,17 +1,20 @@
 import os
 
-ENTRY = """Brown-Butter Honey Glazed Donuts (12)
-Dough: 400g all-purpose flour, 50g sugar, 7g active dry yeast, 6g salt, 1/4 tsp nutmeg, 180ml whole milk at 40°C, 1 large egg (50g), 45g soft butter, 1L neutral oil.
-Glaze: 200g icing sugar, 30g butter, 20g honey, 45ml milk, 5ml vanilla, 1g salt.
-1. Whisk milk, yeast and 1 tsp sugar; rest 5 min until foamy. Add flour, remaining sugar, salt, nutmeg and egg; mix to a shaggy dough.
-2. Knead 6-8 min, adding butter gradually, until smooth, elastic and tacky, not sticky. Cover; rise 60-90 min until doubled.
-3. Roll on floured surface to 1.2cm thick. Cut 8cm rings with 3cm holes; reroll scraps once after 10 min rest. Cover; proof 30-45 min until puffy.
-4. Heat 5cm oil to 175°C. Fry 3 at a time, 60-75 sec per side, until deep golden; let oil return to 175°C between batches. Drain on rack 2 min.
-5. Brown glaze butter 2-3 min until nutty. Whisk in honey, milk, vanilla, salt, then icing sugar until pourable. Dip warm tops; set 10 min. Eat same day.
+ENTRY = """Maple Pecan Donuts (12)
+Dough: 420g bread flour, 55g sugar, 7g instant yeast, 6g salt, 180ml milk, 35°C, egg+yolk (68g), 60g soft butter, 1L neutral oil.
+Glaze: 180g icing sugar, 40g butter, 35g maple syrup, 35ml milk, 5ml vanilla, 2g salt, 40g chopped toasted pecans.
+1. Mix flour, sugar, yeast, salt, milk, eggs 2 min; rest 10 min.
+2. Knead 5 min; knead in butter 15g at a time, then 5-7 min until smooth, elastic, just tacky. Cover; rise 60-75 min at 24°C until doubled.
+3. Roll 1.2cm thick, cut 8cm rings (3cm holes) on parchment squares. Rest scraps 10 min, reroll once. Cover, proof 30-40 min until puffy; a fingertip dent springs back slowly.
+4. Heat 5cm oil to 175°C; fry 3 at a time on parchment (pull paper at 20s), 60-75s/side, flipping once, until deep golden. Reheat to 175°C between batches; drain 3 min.
+5. Brown butter 2-3 min until nutty, cool 2 min; whisk in maple, milk, vanilla, salt, then icing sugar: thick, pourable. Dip warm tops, twist, lift; add pecans now. Set 10 min.
 """
 
 
 def main():
+    # Gate: 1-1000 UTF-8 characters. Ratios: 420g flour, 248g milk+egg,
+    # 55g sugar, 60g butter, 7g yeast, 6g salt -- enriched, rollable, light.
+    assert 1 <= len(ENTRY) <= 1000
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
